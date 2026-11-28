@@ -1,53 +1,29 @@
 📊 **Football — confrontations directes récentes**
-📅 Matchs avec signal : 19
+📅 Matchs avec signal : 22
 📆 Période des matchs : aujourd’hui + les 7 prochains jours.
 🔎 Fenêtre H2H : les 3 dernières années.
 
-⚽ **1. FSV Mainz 05 vs 1. FC Union Berlin**
-🏆 Compétition : Bundesliga (Allemagne)
-🗓️ Coup d’envoi : 28/11/2026 à 15:30
-📌 Avantage historique : 1. FC Union Berlin
-📊 Bilan H2H : 1. FC Union Berlin 2 victoire(s) | 3 nul(s) | 0 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
+⚽ **FC Internazionale Milano vs Genoa CFC**
+🏆 Compétition : Serie A (Italie)
+🗓️ Coup d’envoi : 28/11/2026 à 20:45
+📌 Avantage historique : FC Internazionale Milano
+📊 Bilan H2H : FC Internazionale Milano 4 victoire(s) | 2 nul(s) | 0 défaite(s)
+📚 Échantillon : 6 confrontation(s)
+🟢 Avantage H2H net
 
-⚽ **Derby County FC vs Watford FC**
-🏆 Compétition : Championship (Angleterre)
-🗓️ Coup d’envoi : 28/11/2026 à 16:00
-📌 Avantage historique : Watford FC
-📊 Bilan H2H : Watford FC 4 victoire(s) | 0 nul(s) | 0 défaite(s)
-📚 Échantillon : 4 confrontation(s)
-🟡 Avantage H2H à surveiller
+⚽ **Real Madrid CF vs Deportivo Alavés**
+🏆 Compétition : LaLiga (Espagne)
+🗓️ Coup d’envoi : 28/11/2026 à 21:00
+📌 Avantage historique : Real Madrid CF
+📊 Bilan H2H : Real Madrid CF 6 victoire(s) | 0 nul(s) | 0 défaite(s)
+📚 Échantillon : 6 confrontation(s)
+🟢 Avantage H2H net
 
-⚽ **Queens Park Rangers FC vs Sheffield United FC**
-🏆 Compétition : Championship (Angleterre)
-🗓️ Coup d’envoi : 28/11/2026 à 16:00
-📌 Avantage historique : Sheffield United FC
-📊 Bilan H2H : Sheffield United FC 2 victoire(s) | 2 nul(s) | 0 défaite(s)
-📚 Échantillon : 4 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **Moreirense FC vs CD Santa Clara**
+⚽ **Vitória SC vs CF Estrela da Amadora**
 🏆 Compétition : Primeira Liga (Portugal)
-🗓️ Coup d’envoi : 28/11/2026 à 16:30
-📌 Avantage historique : Moreirense FC
-📊 Bilan H2H : Moreirense FC 3 victoire(s) | 1 nul(s) | 0 défaite(s)
-📚 Échantillon : 4 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **Angers SCO vs Racing Club de Lens**
-🏆 Compétition : Ligue 1 (France)
-🗓️ Coup d’envoi : 28/11/2026 à 17:15
-📌 Avantage historique : Racing Club de Lens
-📊 Bilan H2H : Racing Club de Lens 4 victoire(s) | 0 nul(s) | 0 défaite(s)
-📚 Échantillon : 4 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **PSV vs Go Ahead Eagles**
-🏆 Compétition : Eredivisie (Pays-Bas)
-🗓️ Coup d’envoi : 28/11/2026 à 18:45
-📌 Avantage historique : PSV
-📊 Bilan H2H : PSV 4 victoire(s) | 0 nul(s) | 1 défaite(s)
+🗓️ Coup d’envoi : 28/11/2026 à 21:30
+📌 Avantage historique : Vitória SC
+📊 Bilan H2H : Vitória SC 4 victoire(s) | 1 nul(s) | 0 défaite(s)
 📚 Échantillon : 5 confrontation(s)
 🟡 Avantage H2H à surveiller
 
@@ -72,6 +48,46 @@
 🗓️ Coup d’envoi : 29/11/2026 à 14:30
 📌 Avantage historique : AFC Ajax
 📊 Bilan H2H : AFC Ajax 3 victoire(s) | 1 nul(s) | 1 défaite(s)
+📚 Échantillon : 5 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **US Sassuolo Calcio vs SSC Napoli**
+🏆 Compétition : Serie A (Italie)
+🗓️ Coup d’envoi : 29/11/2026 à 15:00
+📌 Avantage historique : SSC Napoli
+📊 Bilan H2H : SSC Napoli 3 victoire(s) | 0 nul(s) | 0 défaite(s)
+📚 Échantillon : 3 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **Fulham FC vs AFC Bournemouth**
+🏆 Compétition : Premier League (Angleterre)
+🗓️ Coup d’envoi : 29/11/2026 à 15:05
+📌 Avantage historique : AFC Bournemouth
+📊 Bilan H2H : AFC Bournemouth 4 victoire(s) | 1 nul(s) | 1 défaite(s)
+📚 Échantillon : 6 confrontation(s)
+🟢 Avantage H2H net
+
+⚽ **SC Freiburg vs RB Leipzig**
+🏆 Compétition : Bundesliga (Allemagne)
+🗓️ Coup d’envoi : 29/11/2026 à 15:30
+📌 Avantage historique : RB Leipzig
+📊 Bilan H2H : RB Leipzig 3 victoire(s) | 1 nul(s) | 1 défaite(s)
+📚 Échantillon : 5 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **Toulouse FC vs Stade Rennais FC 1901**
+🏆 Compétition : Ligue 1 (France)
+🗓️ Coup d’envoi : 29/11/2026 à 17:15
+📌 Avantage historique : Toulouse FC
+📊 Bilan H2H : Toulouse FC 3 victoire(s) | 2 nul(s) | 1 défaite(s)
+📚 Échantillon : 6 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **TSG 1899 Hoffenheim vs FC Augsburg**
+🏆 Compétition : Bundesliga (Allemagne)
+🗓️ Coup d’envoi : 29/11/2026 à 17:30
+📌 Avantage historique : TSG 1899 Hoffenheim
+📊 Bilan H2H : TSG 1899 Hoffenheim 2 victoire(s) | 3 nul(s) | 0 défaite(s)
 📚 Échantillon : 5 confrontation(s)
 🟡 Avantage H2H à surveiller
 
@@ -106,21 +122,5 @@
 📊 Bilan H2H : Real Madrid CF 6 victoire(s) | 0 nul(s) | 0 défaite(s)
 📚 Échantillon : 6 confrontation(s)
 🟢 Avantage H2H net
-
-⚽ **Chelsea FC vs Crystal Palace FC**
-🏆 Compétition : Premier League (Angleterre)
-🗓️ Coup d’envoi : 02/12/2026 à 20:30
-📌 Avantage historique : Chelsea FC
-📊 Bilan H2H : Chelsea FC 3 victoire(s) | 3 nul(s) | 0 défaite(s)
-📚 Échantillon : 6 confrontation(s)
-🟢 Avantage H2H net
-
-⚽ **Brentford FC vs Arsenal FC**
-🏆 Compétition : Premier League (Angleterre)
-🗓️ Coup d’envoi : 02/12/2026 à 21:15
-📌 Avantage historique : Arsenal FC
-📊 Bilan H2H : Arsenal FC 3 victoire(s) | 2 nul(s) | 0 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
 
 ℹ️ Signal fondé uniquement sur les confrontations directes des 3 dernières années. Il ne prédit pas un résultat et ne garantit pas une victoire.
