@@ -1,20 +1,5 @@
 [
   {
-    "competition":"PL",
-    "utcDate":"2026-12-03T20:00:00Z",
-    "date_local":"03\/12\/2026",
-    "time_local":"21:00",
-    "homeTeam":"Tottenham Hotspur FC",
-    "awayTeam":"Fulham FC",
-    "dominant_team":"Fulham FC",
-    "h2h_matches":5,
-    "dominant_wins":4,
-    "draws":1,
-    "dominant_losses":0,
-    "h2h_signal":"🟡 Avantage H2H à surveiller",
-    "recent_h2h":"[{\"date\": \"2026-03-01\", \"home\": \"Fulham FC\", \"away\": \"Tottenham Hotspur FC\", \"score\": \"2-1\"}, {\"date\": \"2025-11-29\", \"home\": \"Tottenham Hotspur FC\", \"away\": \"Fulham FC\", \"score\": \"1-2\"}, {\"date\": \"2025-03-16\", \"home\": \"Fulham FC\", \"away\": \"Tottenham Hotspur FC\", \"score\": \"2-0\"}, {\"date\": \"2024-12-01\", \"home\": \"Tottenham Hotspur FC\", \"away\": \"Fulham FC\", \"score\": \"1-1\"}, {\"date\": \"2024-03-16\", \"home\": \"Fulham FC\", \"away\": \"Tottenham Hotspur FC\", \"score\": \"3-0\"}]"
-  },
-  {
     "competition":"FL1",
     "utcDate":"2026-12-04T19:45:00Z",
     "date_local":"04\/12\/2026",
