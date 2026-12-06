@@ -1,39 +1,7 @@
 📊 **Football — confrontations directes récentes**
-📅 Matchs avec signal : 15
+📅 Matchs avec signal : 12
 📆 Période des matchs : aujourd’hui + les 7 prochains jours.
 🔎 Fenêtre H2H : les 3 dernières années.
-
-⚽ **Watford FC vs Millwall FC**
-🏆 Compétition : Championship (Angleterre)
-🗓️ Coup d’envoi : 05/12/2026 à 13:30
-📌 Avantage historique : Millwall FC
-📊 Bilan H2H : Millwall FC 4 victoire(s) | 0 nul(s) | 1 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **FC Barcelona vs RC Celta de Vigo**
-🏆 Compétition : LaLiga (Espagne)
-🗓️ Coup d’envoi : 05/12/2026 à 21:00
-📌 Avantage historique : FC Barcelona
-📊 Bilan H2H : FC Barcelona 4 victoire(s) | 1 nul(s) | 0 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **Brentford FC vs Manchester City FC**
-🏆 Compétition : Premier League (Angleterre)
-🗓️ Coup d’envoi : 05/12/2026 à 21:00
-📌 Avantage historique : Manchester City FC
-📊 Bilan H2H : Manchester City FC 5 victoire(s) | 1 nul(s) | 0 défaite(s)
-📚 Échantillon : 6 confrontation(s)
-🟢 Avantage H2H net
-
-⚽ **Sporting Clube de Braga vs FC Arouca**
-🏆 Compétition : Primeira Liga (Portugal)
-🗓️ Coup d’envoi : 05/12/2026 à 21:30
-📌 Avantage historique : Sporting Clube de Braga
-📊 Bilan H2H : Sporting Clube de Braga 4 victoire(s) | 0 nul(s) | 1 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
 
 ⚽ **AFC Ajax vs FC Utrecht**
 🏆 Compétition : Eredivisie (Pays-Bas)
@@ -51,30 +19,6 @@
 📚 Échantillon : 5 confrontation(s)
 🟡 Avantage H2H à surveiller
 
-⚽ **Everton FC vs Fulham FC**
-🏆 Compétition : Premier League (Angleterre)
-🗓️ Coup d’envoi : 06/12/2026 à 15:00
-📌 Avantage historique : Everton FC
-📊 Bilan H2H : Everton FC 3 victoire(s) | 2 nul(s) | 0 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **Athletic Club vs Real Madrid CF**
-🏆 Compétition : LaLiga (Espagne)
-🗓️ Coup d’envoi : 06/12/2026 à 16:15
-📌 Avantage historique : Real Madrid CF
-📊 Bilan H2H : Real Madrid CF 4 victoire(s) | 0 nul(s) | 1 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **Tottenham Hotspur FC vs Arsenal FC**
-🏆 Compétition : Premier League (Angleterre)
-🗓️ Coup d’envoi : 06/12/2026 à 17:30
-📌 Avantage historique : Arsenal FC
-📊 Bilan H2H : Arsenal FC 5 victoire(s) | 0 nul(s) | 0 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
-
 ⚽ **Juventus FC vs Udinese Calcio**
 🏆 Compétition : Serie A (Italie)
 🗓️ Coup d’envoi : 06/12/2026 à 18:00
@@ -82,14 +26,6 @@
 📊 Bilan H2H : Juventus FC 4 victoire(s) | 0 nul(s) | 1 défaite(s)
 📚 Échantillon : 5 confrontation(s)
 🟡 Avantage H2H à surveiller
-
-⚽ **Getafe CF vs Valencia CF**
-🏆 Compétition : LaLiga (Espagne)
-🗓️ Coup d’envoi : 06/12/2026 à 18:30
-📌 Avantage historique : Valencia CF
-📊 Bilan H2H : Valencia CF 4 victoire(s) | 1 nul(s) | 1 défaite(s)
-📚 Échantillon : 6 confrontation(s)
-🟢 Avantage H2H net
 
 ⚽ **ACF Fiorentina vs Cagliari Calcio**
 🏆 Compétition : Serie A (Italie)
@@ -121,6 +57,46 @@
 📌 Avantage historique : West Bromwich Albion FC
 📊 Bilan H2H : West Bromwich Albion FC 2 victoire(s) | 4 nul(s) | 0 défaite(s)
 📚 Échantillon : 6 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **1. FC Köln vs RB Leipzig**
+🏆 Compétition : Bundesliga (Allemagne)
+🗓️ Coup d’envoi : 12/12/2026 à 15:30
+📌 Avantage historique : RB Leipzig
+📊 Bilan H2H : RB Leipzig 3 victoire(s) | 0 nul(s) | 0 défaite(s)
+📚 Échantillon : 3 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **SS Lazio vs AS Roma**
+🏆 Compétition : Serie A (Italie)
+🗓️ Coup d’envoi : 13/12/2026 à 12:30
+📌 Avantage historique : AS Roma
+📊 Bilan H2H : AS Roma 4 victoire(s) | 1 nul(s) | 0 défaite(s)
+📚 Échantillon : 5 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **Club Atlético de Madrid vs Valencia CF**
+🏆 Compétition : LaLiga (Espagne)
+🗓️ Coup d’envoi : 13/12/2026 à 14:00
+📌 Avantage historique : Club Atlético de Madrid
+📊 Bilan H2H : Club Atlético de Madrid 5 victoire(s) | 0 nul(s) | 0 défaite(s)
+📚 Échantillon : 5 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **FC Groningen vs Feyenoord Rotterdam**
+🏆 Compétition : Eredivisie (Pays-Bas)
+🗓️ Coup d’envoi : 13/12/2026 à 14:30
+📌 Avantage historique : Feyenoord Rotterdam
+📊 Bilan H2H : Feyenoord Rotterdam 3 victoire(s) | 1 nul(s) | 0 défaite(s)
+📚 Échantillon : 4 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **FC Lorient vs Lille OSC**
+🏆 Compétition : Ligue 1 (France)
+🗓️ Coup d’envoi : 13/12/2026 à 15:00
+📌 Avantage historique : Lille OSC
+📊 Bilan H2H : Lille OSC 2 victoire(s) | 1 nul(s) | 0 défaite(s)
+📚 Échantillon : 3 confrontation(s)
 🟡 Avantage H2H à surveiller
 
 ℹ️ Signal fondé uniquement sur les confrontations directes des 3 dernières années. Il ne prédit pas un résultat et ne garantit pas une victoire.
