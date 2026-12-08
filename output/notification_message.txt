@@ -1,39 +1,7 @@
 📊 **Football — confrontations directes récentes**
-📅 Matchs avec signal : 12
+📅 Matchs avec signal : 15
 📆 Période des matchs : aujourd’hui + les 7 prochains jours.
 🔎 Fenêtre H2H : les 3 dernières années.
-
-⚽ **AFC Ajax vs FC Utrecht**
-🏆 Compétition : Eredivisie (Pays-Bas)
-🗓️ Coup d’envoi : 06/12/2026 à 14:30
-📌 Avantage historique : FC Utrecht
-📊 Bilan H2H : FC Utrecht 3 victoire(s) | 1 nul(s) | 1 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **Go Ahead Eagles vs FC Twente '65**
-🏆 Compétition : Eredivisie (Pays-Bas)
-🗓️ Coup d’envoi : 06/12/2026 à 14:30
-📌 Avantage historique : FC Twente '65
-📊 Bilan H2H : FC Twente '65 4 victoire(s) | 1 nul(s) | 0 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **Juventus FC vs Udinese Calcio**
-🏆 Compétition : Serie A (Italie)
-🗓️ Coup d’envoi : 06/12/2026 à 18:00
-📌 Avantage historique : Juventus FC
-📊 Bilan H2H : Juventus FC 4 victoire(s) | 0 nul(s) | 1 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
-
-⚽ **ACF Fiorentina vs Cagliari Calcio**
-🏆 Compétition : Serie A (Italie)
-🗓️ Coup d’envoi : 07/12/2026 à 20:45
-📌 Avantage historique : ACF Fiorentina
-📊 Bilan H2H : ACF Fiorentina 3 victoire(s) | 1 nul(s) | 1 défaite(s)
-📚 Échantillon : 5 confrontation(s)
-🟡 Avantage H2H à surveiller
 
 ⚽ **Blackburn Rovers FC vs Norwich City FC**
 🏆 Compétition : Championship (Angleterre)
@@ -67,6 +35,38 @@
 📚 Échantillon : 3 confrontation(s)
 🟡 Avantage H2H à surveiller
 
+⚽ **Blackburn Rovers FC vs Derby County FC**
+🏆 Compétition : Championship (Angleterre)
+🗓️ Coup d’envoi : 12/12/2026 à 16:00
+📌 Avantage historique : Derby County FC
+📊 Bilan H2H : Derby County FC 3 victoire(s) | 0 nul(s) | 1 défaite(s)
+📚 Échantillon : 4 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **Sheffield United FC vs Burnley FC**
+🏆 Compétition : Championship (Angleterre)
+🗓️ Coup d’envoi : 12/12/2026 à 16:00
+📌 Avantage historique : Burnley FC
+📊 Bilan H2H : Burnley FC 3 victoire(s) | 0 nul(s) | 0 défaite(s)
+📚 Échantillon : 3 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **Fulham FC vs Brentford FC**
+🏆 Compétition : Premier League (Angleterre)
+🗓️ Coup d’envoi : 12/12/2026 à 16:00
+📌 Avantage historique : Fulham FC
+📊 Bilan H2H : Fulham FC 3 victoire(s) | 2 nul(s) | 0 défaite(s)
+📚 Échantillon : 5 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **Villarreal CF vs Rayo Vallecano de Madrid**
+🏆 Compétition : LaLiga (Espagne)
+🗓️ Coup d’envoi : 12/12/2026 à 16:15
+📌 Avantage historique : Villarreal CF
+📊 Bilan H2H : Villarreal CF 3 victoire(s) | 1 nul(s) | 1 défaite(s)
+📚 Échantillon : 5 confrontation(s)
+🟡 Avantage H2H à surveiller
+
 ⚽ **SS Lazio vs AS Roma**
 🏆 Compétition : Serie A (Italie)
 🗓️ Coup d’envoi : 13/12/2026 à 12:30
@@ -97,6 +97,30 @@
 📌 Avantage historique : Lille OSC
 📊 Bilan H2H : Lille OSC 2 victoire(s) | 1 nul(s) | 0 défaite(s)
 📚 Échantillon : 3 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **Atalanta BC vs Genoa CFC**
+🏆 Compétition : Serie A (Italie)
+🗓️ Coup d’envoi : 14/12/2026 à 18:30
+📌 Avantage historique : Atalanta BC
+📊 Bilan H2H : Atalanta BC 4 victoire(s) | 1 nul(s) | 0 défaite(s)
+📚 Échantillon : 5 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **Juventus FC vs AC Monza**
+🏆 Compétition : Serie A (Italie)
+🗓️ Coup d’envoi : 14/12/2026 à 20:45
+📌 Avantage historique : Juventus FC
+📊 Bilan H2H : Juventus FC 3 victoire(s) | 0 nul(s) | 0 défaite(s)
+📚 Échantillon : 3 confrontation(s)
+🟡 Avantage H2H à surveiller
+
+⚽ **RCD Espanyol de Barcelona vs RC Celta de Vigo**
+🏆 Compétition : LaLiga (Espagne)
+🗓️ Coup d’envoi : 14/12/2026 à 21:00
+📌 Avantage historique : RCD Espanyol de Barcelona
+📊 Bilan H2H : RCD Espanyol de Barcelona 3 victoire(s) | 1 nul(s) | 0 défaite(s)
+📚 Échantillon : 4 confrontation(s)
 🟡 Avantage H2H à surveiller
 
 ℹ️ Signal fondé uniquement sur les confrontations directes des 3 dernières années. Il ne prédit pas un résultat et ne garantit pas une victoire.
