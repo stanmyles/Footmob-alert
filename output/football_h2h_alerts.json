@@ -1,20 +1,5 @@
 [
   {
-    "competition":"ELC",
-    "utcDate":"2026-12-08T19:45:00Z",
-    "date_local":"08\/12\/2026",
-    "time_local":"20:45",
-    "homeTeam":"Blackburn Rovers FC",
-    "awayTeam":"Norwich City FC",
-    "dominant_team":"Norwich City FC",
-    "h2h_matches":5,
-    "dominant_wins":2,
-    "draws":3,
-    "dominant_losses":0,
-    "h2h_signal":"🟡 Avantage H2H à surveiller",
-    "recent_h2h":"[{\"date\": \"2026-02-07\", \"home\": \"Norwich City FC\", \"away\": \"Blackburn Rovers FC\", \"score\": \"2-0\"}, {\"date\": \"2025-08-30\", \"home\": \"Blackburn Rovers FC\", \"away\": \"Norwich City FC\", \"score\": \"0-2\"}, {\"date\": \"2025-03-01\", \"home\": \"Blackburn Rovers FC\", \"away\": \"Norwich City FC\", \"score\": \"1-1\"}, {\"date\": \"2024-08-17\", \"home\": \"Norwich City FC\", \"away\": \"Blackburn Rovers FC\", \"score\": \"2-2\"}, {\"date\": \"2024-02-24\", \"home\": \"Blackburn Rovers FC\", \"away\": \"Norwich City FC\", \"score\": \"1-1\"}]"
-  },
-  {
     "competition":"PD",
     "utcDate":"2026-12-09T19:00:00Z",
     "date_local":"09\/12\/2026",
@@ -118,6 +103,51 @@
     "dominant_losses":1,
     "h2h_signal":"🟡 Avantage H2H à surveiller",
     "recent_h2h":"[{\"date\": \"2026-05-17\", \"home\": \"Rayo Vallecano de Madrid\", \"away\": \"Villarreal CF\", \"score\": \"2-0\"}, {\"date\": \"2025-11-01\", \"home\": \"Villarreal CF\", \"away\": \"Rayo Vallecano de Madrid\", \"score\": \"4-0\"}, {\"date\": \"2025-02-22\", \"home\": \"Rayo Vallecano de Madrid\", \"away\": \"Villarreal CF\", \"score\": \"0-1\"}, {\"date\": \"2024-12-18\", \"home\": \"Villarreal CF\", \"away\": \"Rayo Vallecano de Madrid\", \"score\": \"1-1\"}, {\"date\": \"2024-04-28\", \"home\": \"Villarreal CF\", \"away\": \"Rayo Vallecano de Madrid\", \"score\": \"3-0\"}]"
+  },
+  {
+    "competition":"SA",
+    "utcDate":"2026-12-12T17:00:00Z",
+    "date_local":"12\/12\/2026",
+    "time_local":"18:00",
+    "homeTeam":"US Lecce",
+    "awayTeam":"US Sassuolo Calcio",
+    "dominant_team":"US Lecce",
+    "h2h_matches":3,
+    "dominant_wins":2,
+    "draws":1,
+    "dominant_losses":0,
+    "h2h_signal":"🟡 Avantage H2H à surveiller",
+    "recent_h2h":"[{\"date\": \"2026-05-17\", \"home\": \"US Sassuolo Calcio\", \"away\": \"US Lecce\", \"score\": \"2-3\"}, {\"date\": \"2025-10-18\", \"home\": \"US Lecce\", \"away\": \"US Sassuolo Calcio\", \"score\": \"0-0\"}, {\"date\": \"2024-04-21\", \"home\": \"US Sassuolo Calcio\", \"away\": \"US Lecce\", \"score\": \"0-3\"}]"
+  },
+  {
+    "competition":"BL1",
+    "utcDate":"2026-12-12T17:30:00Z",
+    "date_local":"12\/12\/2026",
+    "time_local":"18:30",
+    "homeTeam":"Borussia Mönchengladbach",
+    "awayTeam":"Eintracht Frankfurt",
+    "dominant_team":"Eintracht Frankfurt",
+    "h2h_matches":6,
+    "dominant_wins":4,
+    "draws":2,
+    "dominant_losses":0,
+    "h2h_signal":"🟢 Avantage H2H net",
+    "recent_h2h":"[{\"date\": \"2026-02-14\", \"home\": \"Eintracht Frankfurt\", \"away\": \"Borussia Mönchengladbach\", \"score\": \"3-0\"}, {\"date\": \"2025-09-27\", \"home\": \"Borussia Mönchengladbach\", \"away\": \"Eintracht Frankfurt\", \"score\": \"4-6\"}, {\"date\": \"2025-02-08\", \"home\": \"Borussia Mönchengladbach\", \"away\": \"Eintracht Frankfurt\", \"score\": \"1-1\"}, {\"date\": \"2024-09-21\", \"home\": \"Eintracht Frankfurt\", \"away\": \"Borussia Mönchengladbach\", \"score\": \"2-0\"}, {\"date\": \"2024-05-11\", \"home\": \"Borussia Mönchengladbach\", \"away\": \"Eintracht Frankfurt\", \"score\": \"1-1\"}, {\"date\": \"2023-12-20\", \"home\": \"Eintracht Frankfurt\", \"away\": \"Borussia Mönchengladbach\", \"score\": \"2-1\"}]"
+  },
+  {
+    "competition":"PL",
+    "utcDate":"2026-12-12T17:30:00Z",
+    "date_local":"12\/12\/2026",
+    "time_local":"18:30",
+    "homeTeam":"Manchester City FC",
+    "awayTeam":"Chelsea FC",
+    "dominant_team":"Manchester City FC",
+    "h2h_matches":5,
+    "dominant_wins":3,
+    "draws":2,
+    "dominant_losses":0,
+    "h2h_signal":"🟡 Avantage H2H à surveiller",
+    "recent_h2h":"[{\"date\": \"2026-04-12\", \"home\": \"Chelsea FC\", \"away\": \"Manchester City FC\", \"score\": \"0-3\"}, {\"date\": \"2026-01-04\", \"home\": \"Manchester City FC\", \"away\": \"Chelsea FC\", \"score\": \"1-1\"}, {\"date\": \"2025-01-25\", \"home\": \"Manchester City FC\", \"away\": \"Chelsea FC\", \"score\": \"3-1\"}, {\"date\": \"2024-08-18\", \"home\": \"Chelsea FC\", \"away\": \"Manchester City FC\", \"score\": \"0-2\"}, {\"date\": \"2024-02-17\", \"home\": \"Manchester City FC\", \"away\": \"Chelsea FC\", \"score\": \"1-1\"}]"
   },
   {
     "competition":"SA",
