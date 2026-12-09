@@ -44,6 +44,14 @@ def buts(g):
     return h, a
 
 
+def heure(g):
+    try:
+        d = datetime.fromisoformat(g["date"]).astimezone(ZoneInfo("Europe/Paris"))
+        return d.strftime("%d/%m %H:%M")
+    except Exception:
+        return str(g.get("date", ""))
+
+
 def melange(h2h, forme):
     if h2h and forme:
         return ([(v, POIDS_H2H / len(h2h)) for v in h2h]
@@ -87,9 +95,14 @@ def analyse_ligue(lid, nom, jour):
     if not matchs:
         return []
     saison = matchs[0].get("league", {}).get("season")
-    hist = [g for g in get("games", league=lid, season=saison)
+    brut = get("games", league=lid, season=saison)
+    print(nom, "saison", saison, "matchs reçus:", len(brut),
+          "statuts:", {g.get("status", {}).get("short") for g in brut})
+    hist = [g for g in brut
             if g.get("status", {}).get("short") in FINIS and buts(g)]
+    print(nom, "matchs terminés exploitables:", len(hist))
     hist.sort(key=lambda g: g.get("date", ""))
+
     blocs = []
     for g in matchs:
         dom, ext = g["teams"]["home"], g["teams"]["away"]
@@ -121,7 +134,7 @@ def analyse_ligue(lid, nom, jour):
         rd = seuils_pond(melange(d_h2h, fd_p))
         re_ = seuils_pond(melange(e_h2h, fe_p))
         blocs.append(
-            f"🏒 **{ext['name']} @ {dom['name']}** ({nom}, {len(t_h2h)} confrontations)\n"
+            f"🏒 **{ext['name']} @ {dom['name']}** — {heure(g)} ({nom}, {len(t_h2h)} confrontations)\n"
             f"{fmt('Total', tot)}\n"
             f"{fmt(dom['name'], rd)}\n"
             f"{fmt(ext['name'], re_)}"
@@ -129,9 +142,16 @@ def analyse_ligue(lid, nom, jour):
     return blocs
 
 
-def envoyer(texte):
-    for i in range(0, len(texte), 1900):
-        r = requests.post(WEBHOOK, json={"content": texte[i:i + 1900]}, timeout=30)
+def envoyer(blocs):
+    msg = ""
+    for b in blocs:
+        if len(msg) + len(b) + 2 > 1900:
+            r = requests.post(WEBHOOK, json={"content": msg}, timeout=30)
+            print("Discord:", r.status_code)
+            msg = ""
+        msg += b + "\n\n"
+    if msg.strip():
+        r = requests.post(WEBHOOK, json={"content": msg}, timeout=30)
         print("Discord:", r.status_code)
 
 
@@ -152,9 +172,8 @@ def main():
 
     if len(blocs) == 1:
         blocs.append("Aucun match trouvé aujourd'hui.")
-    texte = "\n\n".join(blocs)
-    print(texte)
-    envoyer(texte)
+    print("\n\n".join(blocs))
+    envoyer(blocs)
 
 
 if __name__ == "__main__":
