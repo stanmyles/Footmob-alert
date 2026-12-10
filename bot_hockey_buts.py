@@ -1,62 +1,98 @@
 import os
 import sys
 import requests
-from datetime import datetime
+from datetime import datetime, timedelta
 from zoneinfo import ZoneInfo
 
-KEY = os.environ.get("HOCKEY_API_KEY", "")
+KEY = os.environ.get("HIGHLIGHTLY_API_KEY", "")
 WEBHOOK = os.environ.get("DISCORD_WEBHOOK_URL", "")
-BASE = "https://v1.hockey.api-sports.io"
-H = {"x-apisports-key": KEY}
+BASE = "https://hockey.highlightly.net"
+H = {"x-rapidapi-key": KEY}
+TZ = "Europe/Paris"
 
-LIGUES = {57: "NHL", 58: "AHL", 13: "Liiga", 47: "SHL", 35: "KHL", 19: "DEL"}
-FINIS = {"FT", "AOT", "AP"}
+LIGUES = [("NHL", "US"), ("AHL", "US"), ("Liiga", "FI"),
+          ("SHL", "SE"), ("KHL", "RU"), ("DEL", "DE")]
+MAX_MATCHS = 25
+BUDGET = 95
 SEUIL = 70
-NB_FORME = 10
 POIDS_H2H = 0.6
 POIDS_FORME = 0.4
 
-TOUS = None
+REQ = 0
+CACHE_FORME = {}
+PLAN_AFFICHE = False
 
 
 def get(path, **params):
+    global REQ, PLAN_AFFICHE
+    REQ += 1
     r = requests.get(f"{BASE}/{path}", headers=H, params=params, timeout=30)
-    data = r.json()
-    rest = r.headers.get("x-ratelimit-requests-remaining")
-    print(f"[API] {path} {params} -> HTTP {r.status_code}, "
-          f"résultats={data.get('results')}, erreurs={data.get('errors')}, restant={rest}")
-    r.raise_for_status()
-    return data.get("response", [])
-
-
-def matchs_du_jour(lid, jour):
-    global TOUS
-    if TOUS is None:
-        TOUS = get("games", date=jour)
-    return [g for g in TOUS if g.get("league", {}).get("id") == lid]
-
-
-def buts(g):
-    sc = g.get("scores", {})
-    h, a = sc.get("home"), sc.get("away")
-    if h is None or a is None:
+    print(f"[API] {path} {params} -> HTTP {r.status_code} (requête n°{REQ})")
+    if r.status_code != 200:
+        print("   détail:", r.text[:200])
         return None
-    return h, a
+    data = r.json()
+    if isinstance(data, dict) and not PLAN_AFFICHE and data.get("plan"):
+        print("   plan:", data["plan"])
+        PLAN_AFFICHE = True
+    return data
+
+
+def liste(data):
+    if data is None:
+        return []
+    if isinstance(data, dict):
+        return data.get("data", [])
+    return data
+
+
+def score(g):
+    s = g.get("state", {}).get("score", {}).get("current")
+    try:
+        h, a = [int(x) for x in s.split("-")]
+        return h, a
+    except Exception:
+        return None
+
+
+def termine(g):
+    return g.get("state", {}).get("description", "").startswith("Finished") and score(g)
 
 
 def heure(g):
     try:
-        d = datetime.fromisoformat(g["date"]).astimezone(ZoneInfo("Europe/Paris"))
+        d = datetime.fromisoformat(g["date"].replace("Z", "+00:00")).astimezone(ZoneInfo(TZ))
         return d.strftime("%d/%m %H:%M")
     except Exception:
         return str(g.get("date", ""))
 
 
-def melange(h2h, forme):
-    if h2h and forme:
+def matchs_ligue(nom, pays, jour):
+    rep = liste(get("matches", leagueName=nom, countryCode=pays,
+                    date=jour, timezone=TZ, limit=100))
+    print(nom, jour, "ligues vues:", {g.get("league", {}).get("name") for g in rep})
+    return [g for g in rep
+            if g.get("league", {}).get("name", "").lower() == nom.lower()
+            and g.get("state", {}).get("description") == "Not started"]
+
+
+def forme(tid):
+    if tid not in CACHE_FORME:
+        jeux = [g for g in liste(get("last-five-games", teamId=tid)) if termine(g)]
+        tot, pers = [], []
+        for g in jeux:
+            h, a = score(g)
+            tot.append(h + a)
+            pers.append(h if g["homeTeam"]["id"] == tid else a)
+        CACHE_FORME[tid] = (tot, pers)
+    return CACHE_FORME[tid]
+
+
+def melange(h2h, fm):
+    if h2h and fm:
         return ([(v, POIDS_H2H / len(h2h)) for v in h2h]
-                + [(v, POIDS_FORME / len(forme)) for v in forme])
-    base = h2h or forme
+                + [(v, POIDS_FORME / len(fm)) for v in fm])
+    base = h2h or fm
     if not base:
         return []
     return [(v, 1 / len(base)) for v in base]
@@ -79,67 +115,32 @@ def seuils_pond(paires):
 def fmt(nom, r):
     if not r:
         return f"**{nom}** : n/a"
-    if r["plus"]:
-        pl = f"Plus de {str(r['plus'][0]).replace('.', ',')} ({r['plus'][1] * 100:.0f}%)"
-    else:
-        pl = "Plus de : -"
-    if r["moins"]:
-        mo = f"Moins de {str(r['moins'][0]).replace('.', ',')} ({r['moins'][1] * 100:.0f}%)"
-    else:
-        mo = "Moins de : -"
+    pl = (f"Plus de {str(r['plus'][0]).replace('.', ',')} ({r['plus'][1] * 100:.0f}%)"
+          if r["plus"] else "Plus de : -")
+    mo = (f"Moins de {str(r['moins'][0]).replace('.', ',')} ({r['moins'][1] * 100:.0f}%)"
+          if r["moins"] else "Moins de : -")
     return f"**{nom}** : {pl} | {mo}"
 
 
-def analyse_ligue(lid, nom, jour):
-    matchs = matchs_du_jour(lid, jour)
-    if not matchs:
-        return []
-    saison = matchs[0].get("league", {}).get("season")
-    brut = get("games", league=lid, season=saison)
-    print(nom, "saison", saison, "matchs reçus:", len(brut),
-          "statuts:", {g.get("status", {}).get("short") for g in brut})
-    hist = [g for g in brut
-            if g.get("status", {}).get("short") in FINIS and buts(g)]
-    print(nom, "matchs terminés exploitables:", len(hist))
-    hist.sort(key=lambda g: g.get("date", ""))
-
-    blocs = []
-    for g in matchs:
-        dom, ext = g["teams"]["home"], g["teams"]["away"]
-        idd, ide = dom["id"], ext["id"]
-        t_h2h, d_h2h, e_h2h = [], [], []
-        for m in hist:
-            ih, ia = m["teams"]["home"]["id"], m["teams"]["away"]["id"]
-            if {ih, ia} == {idd, ide}:
-                bh, ba = buts(m)
-                t_h2h.append(bh + ba)
-                d_h2h.append(bh if ih == idd else ba)
-                e_h2h.append(bh if ih == ide else ba)
-
-        def forme(tid):
-            out_t, out_p = [], []
-            for m in reversed(hist):
-                ih, ia = m["teams"]["home"]["id"], m["teams"]["away"]["id"]
-                if tid in (ih, ia):
-                    bh, ba = buts(m)
-                    out_t.append(bh + ba)
-                    out_p.append(bh if ih == tid else ba)
-                    if len(out_t) >= NB_FORME:
-                        break
-            return out_t, out_p
-
-        fd_t, fd_p = forme(idd)
-        fe_t, fe_p = forme(ide)
-        tot = seuils_pond(melange(t_h2h, fd_t + fe_t))
-        rd = seuils_pond(melange(d_h2h, fd_p))
-        re_ = seuils_pond(melange(e_h2h, fe_p))
-        blocs.append(
-            f"🏒 **{ext['name']} @ {dom['name']}** — {heure(g)} ({nom}, {len(t_h2h)} confrontations)\n"
-            f"{fmt('Total', tot)}\n"
-            f"{fmt(dom['name'], rd)}\n"
-            f"{fmt(ext['name'], re_)}"
-        )
-    return blocs
+def analyse(g, nom):
+    dom, ext = g["homeTeam"], g["awayTeam"]
+    idd, ide = dom["id"], ext["id"]
+    t_h2h, d_h2h, e_h2h = [], [], []
+    for m in liste(get("head-2-head", teamIdOne=idd, teamIdTwo=ide)):
+        if not termine(m):
+            continue
+        bh, ba = score(m)
+        t_h2h.append(bh + ba)
+        d_h2h.append(bh if m["homeTeam"]["id"] == idd else ba)
+        e_h2h.append(bh if m["homeTeam"]["id"] == ide else ba)
+    fd_t, fd_p = forme(idd)
+    fe_t, fe_p = forme(ide)
+    tot = seuils_pond(melange(t_h2h, fd_t + fe_t))
+    rd = seuils_pond(melange(d_h2h, fd_p))
+    re_ = seuils_pond(melange(e_h2h, fe_p))
+    return (f"🏒 **{ext['name']} @ {dom['name']}** — {heure(g)} "
+            f"({nom}, {len(t_h2h)} confrontations)\n"
+            f"{fmt('Total', tot)}\n{fmt(dom['name'], rd)}\n{fmt(ext['name'], re_)}")
 
 
 def envoyer(blocs):
@@ -156,23 +157,37 @@ def envoyer(blocs):
 
 
 def main():
-    print("HOCKEY_API_KEY:", "présent" if KEY else "ABSENT")
+    print("HIGHLIGHTLY_API_KEY:", "présent" if KEY else "ABSENT")
     print("DISCORD_WEBHOOK_URL:", "présent" if WEBHOOK else "ABSENT")
     if not KEY or not WEBHOOK:
-        print("Secret manquant (HOCKEY_API_KEY ou DISCORD_WEBHOOK_URL)")
+        print("Secret manquant (HIGHLIGHTLY_API_KEY ou DISCORD_WEBHOOK_URL)")
         sys.exit(1)
 
-    jour = datetime.now(ZoneInfo("Europe/Paris")).strftime("%Y-%m-%d")
-    blocs = [f"📊 **Indicateur buts hockey — {jour}**"]
-    for lid, nom in LIGUES.items():
+    now = datetime.now(ZoneInfo(TZ))
+    jours = [now.strftime("%Y-%m-%d"), (now + timedelta(days=1)).strftime("%Y-%m-%d")]
+    a_venir = []
+    for jour in jours:
+        for nom, pays in LIGUES:
+            try:
+                a_venir += [(g, nom) for g in matchs_ligue(nom, pays, jour)]
+            except Exception as e:
+                print("Erreur", nom, jour, e)
+    a_venir.sort(key=lambda x: x[0].get("date", ""))
+
+    blocs = [f"📊 **Indicateur buts hockey — matchs à venir ({jours[0]} / {jours[1]})**"]
+    for g, nom in a_venir[:MAX_MATCHS]:
+        if REQ + 3 > BUDGET:
+            print("Budget de requêtes atteint, arrêt.")
+            break
         try:
-            blocs += analyse_ligue(lid, nom, jour)
+            blocs.append(analyse(g, nom))
         except Exception as e:
-            print("Erreur", nom, e)
+            print("Erreur match", e)
 
     if len(blocs) == 1:
-        blocs.append("Aucun match trouvé aujourd'hui.")
+        blocs.append("Aucun match à venir trouvé.")
     print("\n\n".join(blocs))
+    print("Requêtes utilisées:", REQ)
     envoyer(blocs)
 
 
