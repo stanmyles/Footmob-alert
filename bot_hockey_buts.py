@@ -27,7 +27,8 @@ def get(path, **params):
     global REQ, PLAN_AFFICHE
     REQ += 1
     r = requests.get(f"{BASE}/{path}", headers=H, params=params, timeout=30)
-    print(f"[API] {path} {params} -> HTTP {r.status_code} (requête n°{REQ})")
+    rest = r.headers.get("x-ratelimit-requests-remaining")
+    print(f"[API] {path} {params} -> HTTP {r.status_code}, restant={rest} (requête n°{REQ})")
     if r.status_code != 200:
         print("   détail:", r.text[:200])
         return None
