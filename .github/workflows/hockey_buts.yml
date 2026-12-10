@@ -23,6 +23,5 @@ jobs:
       - name: Lancer le bot
         env:
           HIGHLIGHTLY_API_KEY: ${{ secrets.HIGHLIGHTLY_API_KEY }}
-          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK }}
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_HOCKEY }}
         run: python bot_hockey_buts.py
-
